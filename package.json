@@ -1,0 +1,12 @@
+{
+	"name": "omp-program-resume",
+	"version": "0.1.0",
+	"description": "omp extension: Program Resume Protocol (OSC 7577), so a terminal such as Rex can resume an omp session after it restarts",
+	"type": "module",
+	"license": "MIT",
+	"repository": { "type": "git", "url": "https://github.com/scottrus/omp-program-resume.git" },
+	"keywords": ["omp", "oh-my-pi", "omp-extension", "osc-7577", "program-resume", "rex"],
+	"files": ["src", "README.md", "LICENSE"],
+	"omp": { "extensions": ["./src/index.ts"] },
+	"scripts": { "test": "bun test" }
+}
